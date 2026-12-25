@@ -1,0 +1,27 @@
+{
+ "pictures": {
+  "room_draft": {
+   "prompt": "High viewpoint, the camera is up near the ceiling and looks steeply down into an old fossil workroom. The lower two thirds of the picture is one big honey coloured wooden worktable seen from above, its planks running towards us and getting wider, almost empty in the middle, with a few small ammonite fossils, a soft brush and a rolled paper lying on it. Behind the far edge of the table, along the top of the picture, stands the back wall: on the left a tall window with a view of golden trees and a heavy green curtain, sunlight falling through it in soft dusty beams across the table; in the middle wooden cabinets with many small drawers and shelves with fossils and jars; on the right wood panels with pinned pencil drawings of bones.",
+   "style": "Background painting for a warm 2D animated science film: simple solid rounded shapes, soft shading, soft edges, gentle painted wood grain, rich honey, amber, caramel, moss green and terracotta colours, golden late afternoon light from the upper left. Cosy and inviting, no people, no text, no letters, not a photo.",
+   "seed": 11,
+   "width": 1344,
+   "height": 768
+  },
+  "room_fossils": {
+   "prompt": "Keep this room, the same view from above, the same big table, window, curtain, walls and light in exactly the same places. Change the things in it into a fossil hunter's collection: the big wooden cabinet in the middle now shows fossils instead of jars. On its wide open shelf stands one large dinosaur skull seen from the side, with long jaws, pointed teeth and big openings, cream brown, and next to it a big spiral ammonite. On the small shelves above lie a long curved brown claw, one big pointed tooth, a trilobite and more spiral ammonites. No jars and no bottles anywhere. On the low side table at the left lies one big spiral ammonite and a flat stone. On the big table lie a small ammonite, a soft brush and one long curved claw, no paper roll. The wood panels at the right are plain warm honey brown. The paper at the far right edge shows one simple brown drawing of a dinosaur skeleton foot.",
+   "style": "Background painting for a warm 2D animated science film: simple solid rounded shapes, soft shading, soft edges, honey, amber, caramel and moss green colours, golden late light from the upper left. No people, no letters, no human bones, not a photo.",
+   "seed": 32,
+   "width": 1344,
+   "height": 768,
+   "guide": "room_guide.png"
+  },
+  "room_large": {
+   "prompt": "The same picture at higher quality, every shape, colour, light and place exactly the same. A warm fossil workroom seen from above: a big honey coloured wooden table with clear wood grain and a broad beam of late sunlight across it, on it ammonites, a soft brush and a small claw; behind it a wooden cabinet with drawers, a cream brown dinosaur skull with pointed teeth, a big spiral ammonite, claws and trilobites; at the left a tall window with amber trees and a moss green curtain; at the right plain honey brown wood panels and a brown pencil drawing of a dinosaur skeleton.",
+   "style": "Background painting for a warm 2D animated science film: simple solid rounded shapes, soft shading, honey, amber, caramel and moss green colours, golden late light from the upper left. No people, no letters, not a photo.",
+   "seed": 51,
+   "width": 1920,
+   "height": 1088,
+   "guide": "room_fossils_32.png"
+  }
+ }
+}

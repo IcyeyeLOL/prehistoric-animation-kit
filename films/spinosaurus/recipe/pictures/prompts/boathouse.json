@@ -1,0 +1,23 @@
+{
+ "pictures": {
+  "boathouse_draft": {
+   "prompt": "Turn this simple block model into a finished, richly detailed painting. Keep the camera and every size, place and shape exactly the same. Inside a very large old wooden boathouse, seen towards the corner. At the left the calm jade green river comes into the house through a wide low open gate, outside golden evening haze and far trees, a small wooden rowing boat lies in the water beside the wooden quay. A big dark moss green sail cloth hangs at the upper left. Weathered grey green painted board walls, a brown net, tall oars, a small wooden rack with two little rowing boats, a small workbench, two small unlit lanterns. Coils of rope and an oar on the floor near us, big posts and roof beams. Real old wood with grain, knots, pegs and worn edges, soft sunbeams with a little dust slanting down from the upper left, long warm light on the floor boards. Everything near is clear, everything far is softer and hazier. The wall in the middle and at the right stays calm, in quiet brown shade. The upper part stays empty and calm.",
+   "style": "Background painting for a warm 2D animated science film: simple solid rounded shapes, soft shading, honey, amber, caramel, umber and moss green colours, golden late light from the upper left. No people, no animals, no letters, not a photo.",
+   "seed": 11,
+   "width": 1024,
+   "height": 576,
+   "guide": "boathouse_model.png"
+  },
+  "boathouse_large": {
+   "prompt": "The same picture at higher quality, every shape, size, colour, light and place exactly the same. Inside a large old wooden boathouse on an evening: thick golden brown posts and roof beams with soft wood grain, grey green painted board walls, a wide floor of honey coloured planks with fine grain in warm evening light. At the upper left a moss green sail cloth hangs down in soft folds. Behind it a wide open gate to a calm jade green river, trees on the far bank in golden haze, a small wooden rowing boat tied to the quay. Left of the big middle post a brown fishing net and four oars, right of it a small dark lantern that is not lit, a wooden rack with two little rowing boats and a small workbench low down; the board wall above them is empty and calm. On the floor in front a single wooden oar with a green blade at the left and a single coil of rope at the right, nothing else. The upper part and the middle of the wall are calm. Everything is softly and evenly lit, no dark corners. Painted in the same soft golden style, wood and light as the second picture, but nothing from the second picture is shown.",
+   "style": "Background painting for a warm 2D animated science film: solid rounded shapes, soft smooth shading without black outlines, honey, amber, caramel, golden brown and moss green colours, golden late light from the upper left. No people, no animals, no letters, not a photo.",
+   "seed": 21,
+   "width": 1920,
+   "height": 1088,
+   "guide": [
+    "boathouse_guide.png",
+    "workroom_small.png"
+   ]
+  }
+ }
+}

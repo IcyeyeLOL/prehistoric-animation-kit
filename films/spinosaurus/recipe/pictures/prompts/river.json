@@ -1,0 +1,27 @@
+{
+ "pictures": {
+  "bank_draft": {
+   "prompt": "A wide calm river in warm late daylight in the age of dinosaurs, seen from a low place just above the water, looking straight across. The far bank runs level across the whole picture, a little below the middle. Three clear depths. Far away: pale hazy hills and a soft misty line of tall conifers with flat rounded crowns, almost the colour of the warm cream sky. In the middle distance on the far bank: a rich varied river forest of tree ferns with thick dark shaggy trunks and wide lacy crowns, dark green conifers, low round cycads and ferns, fallen logs, a small side stream, reflected softly in the water. Close to us at the bottom left corner and the bottom right corner only: a sandy bank with wet stones, lacy fern leaves and thin green horsetails. The water fills the lower part: clear jade green, soft bands of light on the surface, near the bank the golden sandy ground with pebbles shows through. The wide middle of the water is empty and calm. Big soft warm clouds with light edges, sunbeams through haze from the upper left. Nobody there.",
+   "style": "Background painting for a warm 2D animated science film: solid rounded shapes, rich detail, soft shading, honey, amber, moss and jade green colours, golden light from the upper left, everything paler and softer with distance. No animals, no people, no letters, not a photo.",
+   "seed": 61,
+   "width": 1024,
+   "height": 576
+  },
+  "bank_large": {
+   "prompt": "The same picture at higher quality, every shape, colour, light and place exactly the same, painted finely and evenly: a wide calm river in warm hazy daylight in the age of dinosaurs. On the right bank low tree ferns with short shaggy fibrous trunks and wide umbrella crowns of drooping lacy feathery fern leaves with rolled young tips, between tall slender conifers, low cycads, ferns, moss and fallen logs, paler and softer with distance. On the left far away misty conifers with flat crowns and pale hills. In front a sandy bank with stones, lacy ferns, a few thin horsetails with rings of fine needles, pebbles under clear jade green shallow water, soft light bands on the surface. Soft clouds, sunbeams from the upper left.",
+   "style": "Background painting for a warm 2D animated science film: solid rounded shapes, rich detail, soft shading, honey, amber, moss and jade green colours, golden light from the upper left, everything paler and softer with distance. No animals, no people, no letters, not a photo.",
+   "seed": 71,
+   "width": 1920,
+   "height": 1088,
+   "guide": "bank_guide.png"
+  },
+  "bank_gold": {
+   "prompt": "The same picture at higher quality, every shape, size, colour, light and place exactly the same. A calm jade green river in the age of dinosaurs on a warm golden evening. The whole sky and the mist are deep honey gold with soft golden clouds, brightest low on the left. On the left bank tall trees with rounded umbrella crowns in golden haze, soft hills far away. On the right bank tree ferns with shaggy brown trunks and wide lacy crowns, behind them tall warm-climate conifers with bare trunks and broad rounded cloud-shaped crowns, golden on the side to the light, soft and a little hazy, and a dark green forest with soft rounded bushes. No pointed trees, no Christmas trees. Still water with golden reflections, clear and green in front, a sandy shore with smooth stones, ferns in the corners.",
+   "style": "Background painting for a warm 2D animated science film: solid rounded shapes, rich detail, soft smooth shading, honey gold, amber, moss and jade green colours, golden evening light from the upper left. No animals, no people, no letters, no flowers, no grass, not a photo.",
+   "seed": 91,
+   "width": 1920,
+   "height": 1088,
+   "guide": "gold_guide.png"
+  }
+ }
+}

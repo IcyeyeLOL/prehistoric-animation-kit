@@ -1,0 +1,33 @@
+{
+ "style": "Illustrated 3D render in the look of a polished science animation: solid rounded shapes with soft matte shading, thin dark brown outlines, warm natural colours, soft daylight from the upper left. No text.",
+ "pictures": {
+  "skin_first": {
+   "prompt": "The same picture at higher quality, every line, colour, stripe and rib in exactly the same place. A living Spinosaurus with dry satin skin: warm rust brown back, dark stripes, cream belly, small fine scales, broad soft shading, no shine, no bright spots. The sail and the tail fins are thick opaque skin in deep rust red with raised ribs and an ochre edge. Plain tan background.",
+   "seed": 21,
+   "width": 1344,
+   "height": 768,
+   "guide": "pictures/first_guide.png"
+  },
+  "skin_front": {
+   "prompt": "The same picture at higher quality, crisp and sharp, every shape, line, colour, stripe and rib in exactly the same place. A living Spinosaurus from the side, with its head, neck, small arms, sail, body, muscular thigh and legs. Dry satin skin with small fine pebbly scales everywhere, also on the thigh, arms and legs, clear soft muscle shapes under the skin, no shine, no bright spots. The sail and tail fins are thick opaque skin in rust red with raised ribs and a light ochre edge. Plain tan background.",
+   "seed": 31,
+   "width": 1312,
+   "height": 880,
+   "guide": "piece_front.png"
+  },
+  "skin_rear": {
+   "prompt": "The same picture at higher quality, crisp and sharp, every shape, line, colour, stripe and rib in exactly the same place. Close view of one long flat fish-like tail only, running from the left edge of the picture to its tip at the right: a rust red fin with slanting ribs above, a narrow brown scaly strip with dark bars and a cream line in the middle, a rust red fin with an ochre edge below. Nothing else, no body, no legs, no feet, no head. Dry satin skin with small fine pebbly scales, no shine, no bright spots. Plain tan background.",
+   "seed": 32,
+   "width": 1344,
+   "height": 768,
+   "guide": "piece_rear.png"
+  },
+  "person": {
+   "prompt": "One plain ordinary adult standing upright and relaxed, arms hanging at the sides, whole body from head to feet, seen from the side, looking to the left, normal adult proportions with a small head and long legs, dark hair tied back in a simple knot, plain white shirt with rolled sleeves, plain teal trousers rolled up to the knee, bare feet. Alone in the middle of an empty plain light grey background, no shadow, no ground.",
+   "style": "Illustrated 3D look of a polished science animation, solid rounded shapes, soft matte shading, thin dark brown outlines, warm natural colours, soft daylight from the upper left. No text.",
+   "seed": 11,
+   "width": 768,
+   "height": 1344
+  }
+ }
+}

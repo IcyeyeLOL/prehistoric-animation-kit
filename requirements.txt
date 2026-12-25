@@ -1,0 +1,18 @@
+# The versions the film was made with, on Python 3.12. Also needed, but not Python packages: Blender 5.2 and ffmpeg.
+
+# making a film from the finished parts (make.py)
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+skia-python==144.1
+psutil==7.2.2
+
+# making new parts (films/*/recipe and engine/paint.py)
+scipy==1.18.1
+pillow==13.0.0
+# On Windows install torch first, in the build for NVIDIA cards, or the painter will not start:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+diffusers==0.43.0
+transformers==5.27.1
+accelerate==1.16.0
+safetensors==0.8.0

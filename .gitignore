@@ -1,0 +1,43 @@
+# made by the tools, can always be made again
+out/
+/*.png
+/*.jpg
+/*.mp4
+__pycache__/
+*.pyc
+*.part.png
+*.tmp.png
+*.lock
+*.blend
+*.blend1
+# programs and models, far too big and not ours
+.venv/
+venv/
+env/
+*.safetensors
+# never in this repo
+*.env
+.env.*
+*.key
+*.pem
+*.p12
+id_rsa*
+id_ed25519*
+*webhook*
+*credential*
+*secret*
+*token*
+*api_key*
+*apikey*
+*password*
+*cookies*
+.netrc
+id_ecdsa*
+*.pfx
+service_account*.json
+CLAUDE.local.md
+.claude/settings.local.json
+# left by the computer
+.DS_Store
+Thumbs.db
+desktop.ini
