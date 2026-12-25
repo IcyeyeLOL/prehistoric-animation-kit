@@ -10,7 +10,7 @@ painted by an AI painter on the maker's own computer. Two small places of the li
 | Tool | Used for | Licence |
 |---|---|---|
 | FLUX.2 klein 4B by Black Forest Labs | paintings | Apache 2.0 (licence file of the model folder). The model is not in the kit |
-| Blender 5.2 | 3D pictures | GPL. It covers the program, not the pictures made with it. The scripts here that run inside Blender (`engine/film3d.py`, `engine/look.py`, `films/*/scenes/*.py`) use Blender's Python interface, so they have to be shared under a licence that fits the GPL, such as MIT. Blender itself is not in the kit |
+| Blender 5.2 | 3D pictures | GPL. It covers the program, not the pictures made with it. The scripts here that run inside Blender (`engine/film3d.py`, `engine/look.py`, `films/*/scenes/*.py`) use Blender's Python interface, so they have to be shared under a licence that fits the GPL. The [MIT licence](../../../LICENSE) of this kit does. Blender itself is not in the kit |
 | Python with numpy, OpenCV, scipy, skia, pillow, psutil, torch, diffusers, transformers, accelerate, safetensors | everything drawn or finished by code | free licences (BSD, MIT or Apache type). Not in the kit |
 | ffmpeg with x264 | writes the mp4 | LGPL and GPL. They cover the programs, not the film. Not in the kit |
 | Segoe UI Bold, a font of Microsoft that comes with Windows | letters in the film and in `note_scale.png` | only finished letters inside pictures. The font file is not in the kit; without it another bold font is used |

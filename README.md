@@ -45,4 +45,4 @@ Where every picture and number comes from is listed in [SOURCES.md](films/spinos
 
 ## Licence
 
-None has been chosen yet. The programs the kit uses have their own licences, see SOURCES.md.
+The kit is free to use, change and share, also for money, under the [MIT licence](LICENSE). Keep the licence text with every copy. The programs it uses are not in the kit and have their own licences, see [SOURCES.md](films/spinosaurus/assets/SOURCES.md).
